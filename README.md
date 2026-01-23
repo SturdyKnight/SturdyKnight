@@ -7,7 +7,7 @@
 
 ###
 
-🌱 I’m currently working on:<br>My Personal Portfolio.<br><br>👯 I’m looking to collaborate on:<br>Any projects!<br><br>🧐 I’m currently learning:<br>Python Flask.<br><br>💬 Ask me about:<br>Anything you'd like to know.<br><br>⚡ Fun fact:<br>I can work and complete any project without prior knowledge of the language (thanks to AI!).
+🌱 I’m currently working on:<br>CTF Challs, Writeups, Automations<br><br>👯 I’m looking to collaborate on:<br>Any projects!<br><br>🧐 I’m currently learning:<br>Python Flask.<br><br>💬 Ask me about:<br>Anything you'd like to know.<br><br>⚡ Fun fact:<br>I can work and complete any project without prior knowledge of the language (thanks to AI!).
 
 ###
 
