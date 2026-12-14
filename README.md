@@ -21,7 +21,7 @@ I'm **Suraj Shankhpal**, a **cybersecurity and IoT** developer from **Pune, Indi
 
 📫 Open to **security, IoT and full-stack roles, internships and freelance work**. [Get in touch](https://sturdyknight.github.io/My-website/#contact).
 
-<p align="center"><img width="640" src="assets/workbench.jpg" alt="Suraj Shankhpal&#39;s workbench: laptop, monitor and ESP32 boards being flashed" /><br><sub>Where it all gets built</sub></p>
+<p align="center"><img width="480" src="assets/workbench.jpg" alt="Suraj Shankhpal&#39;s workbench: laptop, monitor and ESP32 boards being flashed" /><br><sub>Where it all gets built</sub></p>
 
 ## Featured work
 
