@@ -1,69 +1,46 @@
-[![Masterhead](./assets/GitHubHeader.jpg)](https://www.falconmonks.ga)
-<h1 align="center">Hi 👋, I'm Suraj Shankhpal</h1>
+<a href="https://sturdyknight.github.io/My-website/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9580cf,50:7ccbff,100:fbbf1a&height=190&section=header&text=Suraj%20Shankhpal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=App%20Developer%20%C2%B7%20Graphic%20Artist%20%C2%B7%20Security%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="Suraj Shankhpal: App Developer, Graphic Artist, Security Enthusiast" />
+</a>
 
-###
+<p align="center">
+  <a href="https://sturdyknight.github.io/My-website/"><img src="https://img.shields.io/badge/Website-sturdyknight.github.io-9580cf?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/suraj-shankhpal-010a35271"><img src="https://img.shields.io/badge/LinkedIn-Suraj%20Shankhpal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:surajsproductivitymail@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/capzi.e"><img src="https://img.shields.io/badge/Instagram-capzi.e-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
+## About me
 
-###
+I'm a developer from **Pune, India** who builds Android apps, web products and automations, and designs the graphics for them too.
 
-🌱 I’m currently working on:<br>CTF Challs, Writeups, Automations<br><br>👯 I’m looking to collaborate on:<br>Any projects!<br><br>🧐 I’m currently learning:<br>Python Flask.<br><br>💬 Ask me about:<br>Anything you'd like to know.<br><br>⚡ Fun fact:<br>I can work and complete any project without prior knowledge of the language (thanks to AI!).
+- 📱 I publish **[Wallycon](https://play.google.com/store/apps/details?id=com.suraj.wallycon)**, a curated wallpaper app with new wallpapers every day, and **Vibez**, a minimal Material You icon pack.
+- 🛡️ I work on **CTF challenges, write-ups and security tooling**.
+- 🌱 I'm currently learning **Python Flask**.
+- 🤝 I'm open to **collaborating** on interesting projects. Feel free to reach out.
 
-###
+## Featured projects
 
-<h1 align="center">Contact me on ! <h1>
-<div align="left">
-  <a href=https://www.linkedin.com/in/suraj-shankhpal-010a35271?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/falconmonks" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="https://www.instagram.com/capzi.e" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto: surajsproductivitymail@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
+| Project | What it is | Stack |
+|---|---|---|
+| [**Wallycon**](https://sturdyknight.github.io/My-website/wallycon/wallycon.html) | Wallpaper app on Google Play: 550+ curated walls with daily updates | Android · [walls-server](https://github.com/SturdyKnight/walls-server) |
+| [**Vibez**](https://sturdyknight.github.io/My-website/vibez/vibez.html) | Minimal Material You icon pack with widget templates | Android |
+| [**Personal Finance Manager**](https://github.com/SturdyKnight/Personal-Finance-Manager) | Tax calculator and personal finance manager | Java |
+| [**BrainBazaar**](https://github.com/SturdyKnight/brainbazaar) | Study material platform for diploma students | HTML · JS |
+| [**Yojak**](https://github.com/SturdyKnight/Yojak-The-smart-scheduler) | Smart scheduler | TypeScript |
+| [**Web-Stego**](https://github.com/SturdyKnight/Web-Stego) | Steganography on the web | Python |
+| [**Leads Generator**](https://github.com/SturdyKnight/Leads-Generator-) | Lead generation tool | TypeScript |
 
-###
+## Tech stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="40" alt="aftereffects logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,java,js,ts,react,nodejs,python,flask,php,c,html,css,mongodb,git,linux,ps,ae&perline=9" alt="Tech stack: Android Studio, Java, JavaScript, TypeScript, React, Node.js, Python, Flask, PHP, C, HTML, CSS, MongoDB, Git, Linux, Photoshop, After Effects" />
+</p>
 
-###
+## GitHub stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sturdyknight&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SturdyKnight&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0b0a12&title_color=9580cf&icon_color=fbbf1a&text_color=c9c5d8" alt="Suraj's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SturdyKnight&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0a12&title_color=9580cf&text_color=c9c5d8" alt="Top languages" />
+</p>
 
-
-###
-
-<div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=msmjihiqzvziai7jcfwp58p1w" alt="Spotify Recently Played" />
-</div>
-
-
-###
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fbbf1a,50:7ccbff,100:9580cf&height=100&section=footer" width="100%" alt="" />
