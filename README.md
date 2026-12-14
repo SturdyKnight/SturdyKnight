@@ -77,7 +77,7 @@ I run my production sites on my own Linux servers instead of paid hosting: Docke
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,arduino,raspberrypi,python,linux,bash,docker,cloudflare,nginx,kotlin,java,androidstudio,ts,js,react,nodejs,postgres,git,githubactions,figma&perline=11" alt="Tech stack: C++, C, Arduino, Raspberry Pi, Python, Linux, Bash, Docker, Cloudflare, Nginx, Kotlin, Java, Android Studio, TypeScript, JavaScript, React, Node.js, PostgreSQL, Git, GitHub Actions, Figma" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,arduino,python,linux,bash,docker,cloudflare,nginx,kotlin,java,androidstudio,ts,js,react,nodejs,postgres,git,githubactions,figma&perline=11" alt="Tech stack: C++, C, Arduino, Python, Linux, Bash, Docker, Cloudflare, Nginx, Kotlin, Java, Android Studio, TypeScript, JavaScript, React, Node.js, PostgreSQL, Git, GitHub Actions, Figma" />
 </p>
 
 ## GitHub stats
