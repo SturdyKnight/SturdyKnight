@@ -21,6 +21,8 @@ I'm **Suraj Shankhpal**, a **cybersecurity and IoT** developer from **Pune, Indi
 
 📫 Open to **security, IoT and full-stack roles, internships and freelance work**. [Get in touch](https://sturdyknight.github.io/My-website/#contact).
 
+<p align="center"><img width="640" src="assets/workbench.jpg" alt="Suraj Shankhpal&#39;s workbench: laptop, monitor and ESP32 boards being flashed" /><br><sub>Where it all gets built</sub></p>
+
 ## Featured work
 
 ### 🔌 ESP32 security multitool + Desk Buddy · *hardware + firmware*
@@ -39,9 +41,14 @@ A handheld I designed and soldered on perfboard: ESP32-WROOM, 1.8" ST7735 TFT, e
 <br clear="right"/>
 
 ### 🪪 Cyber Badge · *wearable*
+
+<img align="right" width="240" src="assets/cyber-badge.jpg" alt="Suraj Shankhpal holding his handmade Cyber Badge: ESP32-C3 with a TFT showing a photo and an OLED name card" />
+
 A wearable badge on an ESP32-C3: animated clips on a TFT and a name card with a Pac-Man animation on an OLED. I also built a **Badge Studio** web app that turns GIFs and photos into firmware headers and flashes the badge in one click.
 
 `ESP32-C3` `C++` `I2C OLED` `SPI TFT` `Node.js` `ffmpeg`
+
+<br clear="right"/>
 
 ### 📶 Wi-Fi deauthentication tester · *security research*
 An ESP32 tool for testing how my own access points handle 802.11 deauthentication frames. Hard-locked to a single SSID I own: it refuses to transmit if that network isn't found. Phone web UI plus on-device TFT menu. Worked around ESP32 Arduino core 4.0 blocking raw frame injection.
