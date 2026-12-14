@@ -11,6 +11,8 @@
 
 I'm **Suraj Shankhpal**, a cybersecurity and IoT developer from Pune, India. I design ESP32 security hardware, write its firmware, and build the apps and self-hosted servers around it. 📫 Open to **security, IoT and full-stack roles**. [Get in touch](https://sturdyknight.github.io/My-website/#contact).
 
+> 🏆 **2nd place, IdentityShield '26 CTF** (miniOrange × CTF7, Jan 2026), playing solo as `Sturdy_Knight` against full teams.
+
 ## Featured work
 
 <table>
