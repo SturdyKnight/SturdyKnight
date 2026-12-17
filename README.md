@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/surajshankhpal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:surajsproductivitymail@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/capzi.e"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://buymeacoffee.com/suraj.dev"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
 </p>
 
 I'm **Suraj Shankhpal**, a cybersecurity and IoT developer from Pune, India. I design ESP32 security hardware, write its firmware, and build the apps and self-hosted servers around it. 📫 Open to **security, IoT and full-stack roles**. [Get in touch](https://sturdyknight.github.io/My-website/#contact).
